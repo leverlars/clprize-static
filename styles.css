@@ -1,0 +1,82 @@
+:root {
+  --ink: #17221d;
+  --paper: #f6f3eb;
+  --cream: #eae2d0;
+  --gold: #b18436;
+  --gold-light: #d3b879;
+  --moss: #52634f;
+  --line: #cfc8b9;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.6; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--moss); }
+img { display: block; max-width: 100%; }
+
+.site-header { border-top: 6px solid var(--gold); background: var(--paper); }
+.header-inner, .page, .footer-inner { width: min(1120px, calc(100% - 3rem)); margin: auto; }
+.header-inner { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.brand { display: flex; align-items: center; gap: .85rem; text-decoration: none; }
+.brand-mark { width: 38px; height: 38px; display: grid; place-items: center; color: transparent; background: var(--ink) url("/assets/logo.png") center / cover; border-radius: 50%; font-family: var(--serif); font-size: 1.25rem; }
+.brand-name { font-family: var(--serif); font-weight: bold; letter-spacing: .025em; }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.25rem; font-size: .82rem; font-weight: bold; letter-spacing: .08em; text-transform: uppercase; }
+nav a { text-decoration: none; }
+nav a[aria-current="page"] { color: var(--gold); }
+
+.hero { min-height: 500px; display: grid; align-content: center; padding: 5rem max(1.5rem, calc((100vw - 1120px) / 2)); color: #fff; background: linear-gradient(110deg, rgba(18, 31, 25, .96), rgba(18, 31, 25, .72)), url("/assets/diana-aloyce-ishengoma.jpg") center 35% / cover; }
+.eyebrow { margin: 0 0 1rem; color: var(--gold-light); font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; font-weight: bold; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.1; }
+h1 { max-width: 820px; margin: 0; font-size: clamp(2.7rem, 6vw, 5.5rem); font-weight: normal; }
+.hero p:not(.eyebrow) { max-width: 650px; margin: 1.5rem 0 0; font-size: 1.15rem; }
+.button { display: inline-block; margin-top: 2rem; padding: .85rem 1.2rem; border: 1px solid currentColor; color: inherit; text-decoration: none; font-size: .8rem; font-weight: bold; letter-spacing: .1em; text-transform: uppercase; }
+.button:hover { border-color: var(--gold-light); color: var(--gold-light); }
+.page { padding: 4.5rem 0 6rem; }
+.intro { max-width: 750px; margin-bottom: 4rem; }
+.intro h1, .article h1 { font-size: clamp(2.7rem, 5vw, 4.5rem); font-weight: normal; }
+.intro p { font-size: 1.15rem; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 1.5rem; border-bottom: 1px solid var(--line); }
+.section-heading h2 { margin: 0 0 .6rem; font-size: 2rem; font-weight: normal; }
+.section-heading a { font-size: .82rem; font-weight: bold; letter-spacing: .08em; text-transform: uppercase; }
+
+.winner-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.winner-card { min-height: 100%; background: #fffdf8; border: 1px solid var(--line); }
+.winner-card a { text-decoration: none; }
+.winner-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: saturate(.82); }
+.winner-card-content { padding: 1.25rem; }
+.year { margin: 0 0 .5rem; color: var(--gold); font-size: .76rem; font-weight: bold; letter-spacing: .13em; }
+.winner-card h3 { margin: 0; font-size: 1.55rem; font-weight: normal; }
+.winner-card p:not(.year) { margin: .55rem 0 0; font-size: .92rem; }
+
+.article { max-width: 780px; }
+.article h1 { margin: 0 0 2rem; }
+.article h2 { margin-top: 2.7rem; font-size: 1.7rem; font-weight: normal; }
+.article p, .article li { font-size: 1.05rem; }
+.article li { margin: .6rem 0; }
+.article img { width: 100%; margin: 2.5rem 0; border: 1px solid var(--line); }
+.notice { margin: 2rem 0; padding: 1.5rem; border-left: 4px solid var(--gold); background: var(--cream); }
+.archive { display: grid; gap: 1rem; }
+.archive-row { display: grid; grid-template-columns: 90px 1fr auto; gap: 1.5rem; align-items: center; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.archive-row .year { margin: 0; }
+.archive-row h2 { margin: 0; font-size: 1.7rem; font-weight: normal; }
+.archive-row p { margin: .25rem 0 0; }
+.archive-row a:last-child { font-size: .8rem; font-weight: bold; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
+.contact { max-width: 680px; padding: 2rem; background: var(--ink); color: #fff; }
+.contact h2 { margin: 0; font-size: 2rem; font-weight: normal; }
+.contact a { color: var(--gold-light); }
+.site-footer { background: var(--ink); color: #d8ddce; }
+.footer-inner { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0; font-size: .85rem; }
+.footer-inner p { margin: 0; }
+
+@media (max-width: 720px) {
+  .header-inner { padding: 1.1rem 0; align-items: flex-start; flex-direction: column; gap: 1rem; }
+  nav { justify-content: flex-start; gap: .8rem 1.1rem; }
+  .hero { min-height: 470px; padding-top: 4rem; padding-bottom: 4rem; }
+  .winner-grid { grid-template-columns: 1fr; }
+  .archive-row { grid-template-columns: 60px 1fr; gap: .75rem; }
+  .archive-row a:last-child { grid-column: 2; }
+  .footer-inner { flex-direction: column; }
+}
